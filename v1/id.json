@@ -1,0 +1,1741 @@
+{
+ "schema": 1,
+ "country": "ID",
+ "generated": "2026-11-21",
+ "dates": [
+  {
+   "event": "tahun_baru",
+   "start": "2025-01-01",
+   "end": "2025-01-01",
+   "source": "official"
+  },
+  {
+   "event": "isra_miraj",
+   "start": "2025-01-27",
+   "end": "2025-01-27",
+   "source": "estimate"
+  },
+  {
+   "event": "imlek",
+   "start": "2025-01-29",
+   "end": "2025-01-29",
+   "source": "estimate"
+  },
+  {
+   "event": "ramadan",
+   "start": "2025-03-01",
+   "end": "2025-03-30",
+   "source": "estimate"
+  },
+  {
+   "event": "nyepi",
+   "start": "2025-03-29",
+   "end": "2025-03-29",
+   "source": "estimate"
+  },
+  {
+   "event": "idulfitri",
+   "start": "2025-03-31",
+   "end": "2025-04-01",
+   "source": "estimate"
+  },
+  {
+   "event": "wafat_yesus",
+   "start": "2025-04-18",
+   "end": "2025-04-18",
+   "source": "estimate"
+  },
+  {
+   "event": "paskah",
+   "start": "2025-04-20",
+   "end": "2025-04-20",
+   "source": "estimate"
+  },
+  {
+   "event": "kartini",
+   "start": "2025-04-21",
+   "end": "2025-04-21",
+   "source": "official"
+  },
+  {
+   "event": "hari_buruh",
+   "start": "2025-05-01",
+   "end": "2025-05-01",
+   "source": "official"
+  },
+  {
+   "event": "hardiknas",
+   "start": "2025-05-02",
+   "end": "2025-05-02",
+   "source": "official"
+  },
+  {
+   "event": "waisak",
+   "start": "2025-05-12",
+   "end": "2025-05-12",
+   "source": "estimate"
+  },
+  {
+   "event": "harkitnas",
+   "start": "2025-05-20",
+   "end": "2025-05-20",
+   "source": "official"
+  },
+  {
+   "event": "kenaikan",
+   "start": "2025-05-29",
+   "end": "2025-05-29",
+   "source": "estimate"
+  },
+  {
+   "event": "pancasila",
+   "start": "2025-06-01",
+   "end": "2025-06-01",
+   "source": "official"
+  },
+  {
+   "event": "iduladha",
+   "start": "2025-06-06",
+   "end": "2025-06-06",
+   "source": "estimate"
+  },
+  {
+   "event": "muharram",
+   "start": "2025-06-27",
+   "end": "2025-06-27",
+   "source": "estimate"
+  },
+  {
+   "event": "agustusan",
+   "start": "2025-08-17",
+   "end": "2025-08-17",
+   "source": "official"
+  },
+  {
+   "event": "maulid",
+   "start": "2025-09-05",
+   "end": "2025-09-05",
+   "source": "estimate"
+  },
+  {
+   "event": "batik",
+   "start": "2025-10-02",
+   "end": "2025-10-02",
+   "source": "official"
+  },
+  {
+   "event": "sumpah_pemuda",
+   "start": "2025-10-28",
+   "end": "2025-10-28",
+   "source": "official"
+  },
+  {
+   "event": "pahlawan",
+   "start": "2025-11-10",
+   "end": "2025-11-10",
+   "source": "official"
+  },
+  {
+   "event": "hari_guru",
+   "start": "2025-11-25",
+   "end": "2025-11-25",
+   "source": "official"
+  },
+  {
+   "event": "hari_ibu",
+   "start": "2025-12-22",
+   "end": "2025-12-22",
+   "source": "official"
+  },
+  {
+   "event": "natal",
+   "start": "2025-12-25",
+   "end": "2025-12-25",
+   "source": "official"
+  },
+  {
+   "event": "akhir_tahun",
+   "start": "2025-12-31",
+   "end": "2026-01-01",
+   "source": "official"
+  },
+  {
+   "event": "tahun_baru",
+   "start": "2026-01-01",
+   "end": "2026-01-01",
+   "source": "official"
+  },
+  {
+   "event": "isra_miraj",
+   "start": "2026-01-16",
+   "end": "2026-01-16",
+   "source": "official"
+  },
+  {
+   "event": "imlek",
+   "start": "2026-02-17",
+   "end": "2026-02-17",
+   "source": "official"
+  },
+  {
+   "event": "ramadan",
+   "start": "2026-02-19",
+   "end": "2026-03-20",
+   "source": "estimate"
+  },
+  {
+   "event": "nyepi",
+   "start": "2026-03-19",
+   "end": "2026-03-19",
+   "source": "official"
+  },
+  {
+   "event": "idulfitri",
+   "start": "2026-03-21",
+   "end": "2026-03-22",
+   "source": "official"
+  },
+  {
+   "event": "wafat_yesus",
+   "start": "2026-04-03",
+   "end": "2026-04-03",
+   "source": "official"
+  },
+  {
+   "event": "paskah",
+   "start": "2026-04-05",
+   "end": "2026-04-05",
+   "source": "official"
+  },
+  {
+   "event": "kartini",
+   "start": "2026-04-21",
+   "end": "2026-04-21",
+   "source": "official"
+  },
+  {
+   "event": "hari_buruh",
+   "start": "2026-05-01",
+   "end": "2026-05-01",
+   "source": "official"
+  },
+  {
+   "event": "hardiknas",
+   "start": "2026-05-02",
+   "end": "2026-05-02",
+   "source": "official"
+  },
+  {
+   "event": "kenaikan",
+   "start": "2026-05-14",
+   "end": "2026-05-14",
+   "source": "official"
+  },
+  {
+   "event": "harkitnas",
+   "start": "2026-05-20",
+   "end": "2026-05-20",
+   "source": "official"
+  },
+  {
+   "event": "iduladha",
+   "start": "2026-05-27",
+   "end": "2026-05-27",
+   "source": "official"
+  },
+  {
+   "event": "waisak",
+   "start": "2026-05-31",
+   "end": "2026-05-31",
+   "source": "official"
+  },
+  {
+   "event": "pancasila",
+   "start": "2026-06-01",
+   "end": "2026-06-01",
+   "source": "official"
+  },
+  {
+   "event": "muharram",
+   "start": "2026-06-16",
+   "end": "2026-06-16",
+   "source": "official"
+  },
+  {
+   "event": "agustusan",
+   "start": "2026-08-17",
+   "end": "2026-08-17",
+   "source": "official"
+  },
+  {
+   "event": "maulid",
+   "start": "2026-08-25",
+   "end": "2026-08-25",
+   "source": "official"
+  },
+  {
+   "event": "batik",
+   "start": "2026-10-02",
+   "end": "2026-10-02",
+   "source": "official"
+  },
+  {
+   "event": "sumpah_pemuda",
+   "start": "2026-10-28",
+   "end": "2026-10-28",
+   "source": "official"
+  },
+  {
+   "event": "pahlawan",
+   "start": "2026-11-10",
+   "end": "2026-11-10",
+   "source": "official"
+  },
+  {
+   "event": "hari_guru",
+   "start": "2026-11-25",
+   "end": "2026-11-25",
+   "source": "official"
+  },
+  {
+   "event": "hari_ibu",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "source": "official"
+  },
+  {
+   "event": "natal",
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "source": "official"
+  },
+  {
+   "event": "akhir_tahun",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "source": "official"
+  },
+  {
+   "event": "tahun_baru",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "source": "official"
+  },
+  {
+   "event": "isra_miraj",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "source": "official"
+  },
+  {
+   "event": "imlek",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "source": "official"
+  },
+  {
+   "event": "ramadan",
+   "start": "2027-02-08",
+   "end": "2027-03-09",
+   "source": "estimate"
+  },
+  {
+   "event": "nyepi",
+   "start": "2027-03-08",
+   "end": "2027-03-08",
+   "source": "official"
+  },
+  {
+   "event": "idulfitri",
+   "start": "2027-03-10",
+   "end": "2027-03-11",
+   "source": "official"
+  },
+  {
+   "event": "wafat_yesus",
+   "start": "2027-03-26",
+   "end": "2027-03-26",
+   "source": "official"
+  },
+  {
+   "event": "paskah",
+   "start": "2027-03-28",
+   "end": "2027-03-28",
+   "source": "official"
+  },
+  {
+   "event": "kartini",
+   "start": "2027-04-21",
+   "end": "2027-04-21",
+   "source": "official"
+  },
+  {
+   "event": "hari_buruh",
+   "start": "2027-05-01",
+   "end": "2027-05-01",
+   "source": "official"
+  },
+  {
+   "event": "hardiknas",
+   "start": "2027-05-02",
+   "end": "2027-05-02",
+   "source": "official"
+  },
+  {
+   "event": "kenaikan",
+   "start": "2027-05-06",
+   "end": "2027-05-06",
+   "source": "official"
+  },
+  {
+   "event": "iduladha",
+   "start": "2027-05-17",
+   "end": "2027-05-17",
+   "source": "official"
+  },
+  {
+   "event": "harkitnas",
+   "start": "2027-05-20",
+   "end": "2027-05-20",
+   "source": "official"
+  },
+  {
+   "event": "waisak",
+   "start": "2027-05-20",
+   "end": "2027-05-20",
+   "source": "official"
+  },
+  {
+   "event": "pancasila",
+   "start": "2027-06-01",
+   "end": "2027-06-01",
+   "source": "official"
+  },
+  {
+   "event": "muharram",
+   "start": "2027-06-06",
+   "end": "2027-06-06",
+   "source": "official"
+  },
+  {
+   "event": "maulid",
+   "start": "2027-08-15",
+   "end": "2027-08-15",
+   "source": "official"
+  },
+  {
+   "event": "agustusan",
+   "start": "2027-08-17",
+   "end": "2027-08-17",
+   "source": "official"
+  },
+  {
+   "event": "batik",
+   "start": "2027-10-02",
+   "end": "2027-10-02",
+   "source": "official"
+  },
+  {
+   "event": "sumpah_pemuda",
+   "start": "2027-10-28",
+   "end": "2027-10-28",
+   "source": "official"
+  },
+  {
+   "event": "pahlawan",
+   "start": "2027-11-10",
+   "end": "2027-11-10",
+   "source": "official"
+  },
+  {
+   "event": "hari_guru",
+   "start": "2027-11-25",
+   "end": "2027-11-25",
+   "source": "official"
+  },
+  {
+   "event": "hari_ibu",
+   "start": "2027-12-22",
+   "end": "2027-12-22",
+   "source": "official"
+  },
+  {
+   "event": "natal",
+   "start": "2027-12-25",
+   "end": "2027-12-25",
+   "source": "official"
+  },
+  {
+   "event": "isra_miraj",
+   "start": "2027-12-26",
+   "end": "2027-12-26",
+   "source": "official"
+  },
+  {
+   "event": "akhir_tahun",
+   "start": "2027-12-31",
+   "end": "2028-01-01",
+   "source": "official"
+  },
+  {
+   "event": "tahun_baru",
+   "start": "2028-01-01",
+   "end": "2028-01-01",
+   "source": "official"
+  },
+  {
+   "event": "imlek",
+   "start": "2028-01-26",
+   "end": "2028-01-26",
+   "source": "estimate"
+  },
+  {
+   "event": "ramadan",
+   "start": "2028-01-28",
+   "end": "2028-02-26",
+   "source": "estimate"
+  },
+  {
+   "event": "idulfitri",
+   "start": "2028-02-27",
+   "end": "2028-02-28",
+   "source": "estimate"
+  },
+  {
+   "event": "nyepi",
+   "start": "2028-03-26",
+   "end": "2028-03-26",
+   "source": "estimate"
+  },
+  {
+   "event": "wafat_yesus",
+   "start": "2028-04-14",
+   "end": "2028-04-14",
+   "source": "estimate"
+  },
+  {
+   "event": "paskah",
+   "start": "2028-04-16",
+   "end": "2028-04-16",
+   "source": "estimate"
+  },
+  {
+   "event": "kartini",
+   "start": "2028-04-21",
+   "end": "2028-04-21",
+   "source": "official"
+  },
+  {
+   "event": "hari_buruh",
+   "start": "2028-05-01",
+   "end": "2028-05-01",
+   "source": "official"
+  },
+  {
+   "event": "hardiknas",
+   "start": "2028-05-02",
+   "end": "2028-05-02",
+   "source": "official"
+  },
+  {
+   "event": "iduladha",
+   "start": "2028-05-05",
+   "end": "2028-05-05",
+   "source": "estimate"
+  },
+  {
+   "event": "waisak",
+   "start": "2028-05-09",
+   "end": "2028-05-09",
+   "source": "estimate"
+  },
+  {
+   "event": "harkitnas",
+   "start": "2028-05-20",
+   "end": "2028-05-20",
+   "source": "official"
+  },
+  {
+   "event": "kenaikan",
+   "start": "2028-05-25",
+   "end": "2028-05-25",
+   "source": "estimate"
+  },
+  {
+   "event": "muharram",
+   "start": "2028-05-26",
+   "end": "2028-05-26",
+   "source": "estimate"
+  },
+  {
+   "event": "pancasila",
+   "start": "2028-06-01",
+   "end": "2028-06-01",
+   "source": "official"
+  },
+  {
+   "event": "maulid",
+   "start": "2028-08-04",
+   "end": "2028-08-04",
+   "source": "estimate"
+  },
+  {
+   "event": "agustusan",
+   "start": "2028-08-17",
+   "end": "2028-08-17",
+   "source": "official"
+  },
+  {
+   "event": "batik",
+   "start": "2028-10-02",
+   "end": "2028-10-02",
+   "source": "official"
+  },
+  {
+   "event": "sumpah_pemuda",
+   "start": "2028-10-28",
+   "end": "2028-10-28",
+   "source": "official"
+  },
+  {
+   "event": "pahlawan",
+   "start": "2028-11-10",
+   "end": "2028-11-10",
+   "source": "official"
+  },
+  {
+   "event": "hari_guru",
+   "start": "2028-11-25",
+   "end": "2028-11-25",
+   "source": "official"
+  },
+  {
+   "event": "isra_miraj",
+   "start": "2028-12-14",
+   "end": "2028-12-14",
+   "source": "estimate"
+  },
+  {
+   "event": "hari_ibu",
+   "start": "2028-12-22",
+   "end": "2028-12-22",
+   "source": "official"
+  },
+  {
+   "event": "natal",
+   "start": "2028-12-25",
+   "end": "2028-12-25",
+   "source": "official"
+  },
+  {
+   "event": "akhir_tahun",
+   "start": "2028-12-31",
+   "end": "2029-01-01",
+   "source": "official"
+  },
+  {
+   "event": "tahun_baru",
+   "start": "2029-01-01",
+   "end": "2029-01-01",
+   "source": "official"
+  },
+  {
+   "event": "ramadan",
+   "start": "2029-01-16",
+   "end": "2029-02-14",
+   "source": "estimate"
+  },
+  {
+   "event": "imlek",
+   "start": "2029-02-13",
+   "end": "2029-02-13",
+   "source": "estimate"
+  },
+  {
+   "event": "idulfitri",
+   "start": "2029-02-15",
+   "end": "2029-02-16",
+   "source": "estimate"
+  },
+  {
+   "event": "nyepi",
+   "start": "2029-03-15",
+   "end": "2029-03-15",
+   "source": "estimate"
+  },
+  {
+   "event": "wafat_yesus",
+   "start": "2029-03-30",
+   "end": "2029-03-30",
+   "source": "estimate"
+  },
+  {
+   "event": "paskah",
+   "start": "2029-04-01",
+   "end": "2029-04-01",
+   "source": "estimate"
+  },
+  {
+   "event": "kartini",
+   "start": "2029-04-21",
+   "end": "2029-04-21",
+   "source": "official"
+  },
+  {
+   "event": "iduladha",
+   "start": "2029-04-25",
+   "end": "2029-04-25",
+   "source": "estimate"
+  },
+  {
+   "event": "hari_buruh",
+   "start": "2029-05-01",
+   "end": "2029-05-01",
+   "source": "official"
+  },
+  {
+   "event": "hardiknas",
+   "start": "2029-05-02",
+   "end": "2029-05-02",
+   "source": "official"
+  },
+  {
+   "event": "kenaikan",
+   "start": "2029-05-10",
+   "end": "2029-05-10",
+   "source": "estimate"
+  },
+  {
+   "event": "muharram",
+   "start": "2029-05-15",
+   "end": "2029-05-15",
+   "source": "estimate"
+  },
+  {
+   "event": "harkitnas",
+   "start": "2029-05-20",
+   "end": "2029-05-20",
+   "source": "official"
+  },
+  {
+   "event": "waisak",
+   "start": "2029-05-27",
+   "end": "2029-05-27",
+   "source": "estimate"
+  },
+  {
+   "event": "pancasila",
+   "start": "2029-06-01",
+   "end": "2029-06-01",
+   "source": "official"
+  },
+  {
+   "event": "maulid",
+   "start": "2029-07-24",
+   "end": "2029-07-24",
+   "source": "estimate"
+  },
+  {
+   "event": "agustusan",
+   "start": "2029-08-17",
+   "end": "2029-08-17",
+   "source": "official"
+  },
+  {
+   "event": "batik",
+   "start": "2029-10-02",
+   "end": "2029-10-02",
+   "source": "official"
+  },
+  {
+   "event": "sumpah_pemuda",
+   "start": "2029-10-28",
+   "end": "2029-10-28",
+   "source": "official"
+  },
+  {
+   "event": "pahlawan",
+   "start": "2029-11-10",
+   "end": "2029-11-10",
+   "source": "official"
+  },
+  {
+   "event": "hari_guru",
+   "start": "2029-11-25",
+   "end": "2029-11-25",
+   "source": "official"
+  },
+  {
+   "event": "isra_miraj",
+   "start": "2029-12-04",
+   "end": "2029-12-04",
+   "source": "estimate"
+  },
+  {
+   "event": "hari_ibu",
+   "start": "2029-12-22",
+   "end": "2029-12-22",
+   "source": "official"
+  },
+  {
+   "event": "natal",
+   "start": "2029-12-25",
+   "end": "2029-12-25",
+   "source": "official"
+  },
+  {
+   "event": "akhir_tahun",
+   "start": "2029-12-31",
+   "end": "2030-01-01",
+   "source": "official"
+  },
+  {
+   "event": "tahun_baru",
+   "start": "2030-01-01",
+   "end": "2030-01-01",
+   "source": "official"
+  },
+  {
+   "event": "ramadan",
+   "start": "2030-01-05",
+   "end": "2030-02-03",
+   "source": "estimate"
+  },
+  {
+   "event": "imlek",
+   "start": "2030-02-03",
+   "end": "2030-02-03",
+   "source": "estimate"
+  },
+  {
+   "event": "idulfitri",
+   "start": "2030-02-04",
+   "end": "2030-02-05",
+   "source": "estimate"
+  },
+  {
+   "event": "nyepi",
+   "start": "2030-03-05",
+   "end": "2030-03-05",
+   "source": "estimate"
+  },
+  {
+   "event": "iduladha",
+   "start": "2030-04-14",
+   "end": "2030-04-14",
+   "source": "estimate"
+  },
+  {
+   "event": "wafat_yesus",
+   "start": "2030-04-19",
+   "end": "2030-04-19",
+   "source": "estimate"
+  },
+  {
+   "event": "kartini",
+   "start": "2030-04-21",
+   "end": "2030-04-21",
+   "source": "official"
+  },
+  {
+   "event": "paskah",
+   "start": "2030-04-21",
+   "end": "2030-04-21",
+   "source": "estimate"
+  },
+  {
+   "event": "hari_buruh",
+   "start": "2030-05-01",
+   "end": "2030-05-01",
+   "source": "official"
+  },
+  {
+   "event": "hardiknas",
+   "start": "2030-05-02",
+   "end": "2030-05-02",
+   "source": "official"
+  },
+  {
+   "event": "muharram",
+   "start": "2030-05-04",
+   "end": "2030-05-04",
+   "source": "estimate"
+  },
+  {
+   "event": "waisak",
+   "start": "2030-05-16",
+   "end": "2030-05-16",
+   "source": "estimate"
+  },
+  {
+   "event": "harkitnas",
+   "start": "2030-05-20",
+   "end": "2030-05-20",
+   "source": "official"
+  },
+  {
+   "event": "kenaikan",
+   "start": "2030-05-30",
+   "end": "2030-05-30",
+   "source": "estimate"
+  },
+  {
+   "event": "pancasila",
+   "start": "2030-06-01",
+   "end": "2030-06-01",
+   "source": "official"
+  },
+  {
+   "event": "maulid",
+   "start": "2030-07-13",
+   "end": "2030-07-13",
+   "source": "estimate"
+  },
+  {
+   "event": "agustusan",
+   "start": "2030-08-17",
+   "end": "2030-08-17",
+   "source": "official"
+  },
+  {
+   "event": "batik",
+   "start": "2030-10-02",
+   "end": "2030-10-02",
+   "source": "official"
+  },
+  {
+   "event": "sumpah_pemuda",
+   "start": "2030-10-28",
+   "end": "2030-10-28",
+   "source": "official"
+  },
+  {
+   "event": "pahlawan",
+   "start": "2030-11-10",
+   "end": "2030-11-10",
+   "source": "official"
+  },
+  {
+   "event": "isra_miraj",
+   "start": "2030-11-23",
+   "end": "2030-11-23",
+   "source": "estimate"
+  },
+  {
+   "event": "hari_guru",
+   "start": "2030-11-25",
+   "end": "2030-11-25",
+   "source": "official"
+  },
+  {
+   "event": "hari_ibu",
+   "start": "2030-12-22",
+   "end": "2030-12-22",
+   "source": "official"
+  },
+  {
+   "event": "natal",
+   "start": "2030-12-25",
+   "end": "2030-12-25",
+   "source": "official"
+  },
+  {
+   "event": "ramadan",
+   "start": "2030-12-26",
+   "end": "2031-01-24",
+   "source": "estimate"
+  },
+  {
+   "event": "akhir_tahun",
+   "start": "2030-12-31",
+   "end": "2031-01-01",
+   "source": "official"
+  },
+  {
+   "event": "tahun_baru",
+   "start": "2031-01-01",
+   "end": "2031-01-01",
+   "source": "official"
+  },
+  {
+   "event": "imlek",
+   "start": "2031-01-23",
+   "end": "2031-01-23",
+   "source": "estimate"
+  },
+  {
+   "event": "idulfitri",
+   "start": "2031-01-25",
+   "end": "2031-01-26",
+   "source": "estimate"
+  },
+  {
+   "event": "nyepi",
+   "start": "2031-03-24",
+   "end": "2031-03-24",
+   "source": "estimate"
+  },
+  {
+   "event": "iduladha",
+   "start": "2031-04-03",
+   "end": "2031-04-03",
+   "source": "estimate"
+  },
+  {
+   "event": "wafat_yesus",
+   "start": "2031-04-11",
+   "end": "2031-04-11",
+   "source": "estimate"
+  },
+  {
+   "event": "paskah",
+   "start": "2031-04-13",
+   "end": "2031-04-13",
+   "source": "estimate"
+  },
+  {
+   "event": "kartini",
+   "start": "2031-04-21",
+   "end": "2031-04-21",
+   "source": "official"
+  },
+  {
+   "event": "muharram",
+   "start": "2031-04-23",
+   "end": "2031-04-23",
+   "source": "estimate"
+  },
+  {
+   "event": "hari_buruh",
+   "start": "2031-05-01",
+   "end": "2031-05-01",
+   "source": "official"
+  },
+  {
+   "event": "hardiknas",
+   "start": "2031-05-02",
+   "end": "2031-05-02",
+   "source": "official"
+  },
+  {
+   "event": "harkitnas",
+   "start": "2031-05-20",
+   "end": "2031-05-20",
+   "source": "official"
+  },
+  {
+   "event": "kenaikan",
+   "start": "2031-05-22",
+   "end": "2031-05-22",
+   "source": "estimate"
+  },
+  {
+   "event": "pancasila",
+   "start": "2031-06-01",
+   "end": "2031-06-01",
+   "source": "official"
+  },
+  {
+   "event": "waisak",
+   "start": "2031-06-04",
+   "end": "2031-06-04",
+   "source": "estimate"
+  },
+  {
+   "event": "maulid",
+   "start": "2031-07-02",
+   "end": "2031-07-02",
+   "source": "estimate"
+  },
+  {
+   "event": "agustusan",
+   "start": "2031-08-17",
+   "end": "2031-08-17",
+   "source": "official"
+  },
+  {
+   "event": "batik",
+   "start": "2031-10-02",
+   "end": "2031-10-02",
+   "source": "official"
+  },
+  {
+   "event": "sumpah_pemuda",
+   "start": "2031-10-28",
+   "end": "2031-10-28",
+   "source": "official"
+  },
+  {
+   "event": "pahlawan",
+   "start": "2031-11-10",
+   "end": "2031-11-10",
+   "source": "official"
+  },
+  {
+   "event": "isra_miraj",
+   "start": "2031-11-13",
+   "end": "2031-11-13",
+   "source": "estimate"
+  },
+  {
+   "event": "hari_guru",
+   "start": "2031-11-25",
+   "end": "2031-11-25",
+   "source": "official"
+  },
+  {
+   "event": "ramadan",
+   "start": "2031-12-15",
+   "end": "2032-01-13",
+   "source": "estimate"
+  },
+  {
+   "event": "hari_ibu",
+   "start": "2031-12-22",
+   "end": "2031-12-22",
+   "source": "official"
+  },
+  {
+   "event": "natal",
+   "start": "2031-12-25",
+   "end": "2031-12-25",
+   "source": "official"
+  },
+  {
+   "event": "akhir_tahun",
+   "start": "2031-12-31",
+   "end": "2032-01-01",
+   "source": "official"
+  },
+  {
+   "event": "tahun_baru",
+   "start": "2032-01-01",
+   "end": "2032-01-01",
+   "source": "official"
+  },
+  {
+   "event": "idulfitri",
+   "start": "2032-01-14",
+   "end": "2032-01-15",
+   "source": "estimate"
+  },
+  {
+   "event": "imlek",
+   "start": "2032-02-11",
+   "end": "2032-02-11",
+   "source": "estimate"
+  },
+  {
+   "event": "nyepi",
+   "start": "2032-03-12",
+   "end": "2032-03-12",
+   "source": "estimate"
+  },
+  {
+   "event": "iduladha",
+   "start": "2032-03-22",
+   "end": "2032-03-22",
+   "source": "estimate"
+  },
+  {
+   "event": "wafat_yesus",
+   "start": "2032-03-26",
+   "end": "2032-03-26",
+   "source": "estimate"
+  },
+  {
+   "event": "paskah",
+   "start": "2032-03-28",
+   "end": "2032-03-28",
+   "source": "estimate"
+  },
+  {
+   "event": "muharram",
+   "start": "2032-04-12",
+   "end": "2032-04-12",
+   "source": "estimate"
+  },
+  {
+   "event": "kartini",
+   "start": "2032-04-21",
+   "end": "2032-04-21",
+   "source": "official"
+  },
+  {
+   "event": "hari_buruh",
+   "start": "2032-05-01",
+   "end": "2032-05-01",
+   "source": "official"
+  },
+  {
+   "event": "hardiknas",
+   "start": "2032-05-02",
+   "end": "2032-05-02",
+   "source": "official"
+  },
+  {
+   "event": "kenaikan",
+   "start": "2032-05-06",
+   "end": "2032-05-06",
+   "source": "estimate"
+  },
+  {
+   "event": "harkitnas",
+   "start": "2032-05-20",
+   "end": "2032-05-20",
+   "source": "official"
+  },
+  {
+   "event": "waisak",
+   "start": "2032-05-23",
+   "end": "2032-05-23",
+   "source": "estimate"
+  },
+  {
+   "event": "pancasila",
+   "start": "2032-06-01",
+   "end": "2032-06-01",
+   "source": "official"
+  },
+  {
+   "event": "maulid",
+   "start": "2032-06-21",
+   "end": "2032-06-21",
+   "source": "estimate"
+  },
+  {
+   "event": "agustusan",
+   "start": "2032-08-17",
+   "end": "2032-08-17",
+   "source": "official"
+  },
+  {
+   "event": "batik",
+   "start": "2032-10-02",
+   "end": "2032-10-02",
+   "source": "official"
+  },
+  {
+   "event": "sumpah_pemuda",
+   "start": "2032-10-28",
+   "end": "2032-10-28",
+   "source": "official"
+  },
+  {
+   "event": "isra_miraj",
+   "start": "2032-11-01",
+   "end": "2032-11-01",
+   "source": "estimate"
+  },
+  {
+   "event": "pahlawan",
+   "start": "2032-11-10",
+   "end": "2032-11-10",
+   "source": "official"
+  },
+  {
+   "event": "hari_guru",
+   "start": "2032-11-25",
+   "end": "2032-11-25",
+   "source": "official"
+  },
+  {
+   "event": "ramadan",
+   "start": "2032-12-04",
+   "end": "2033-01-02",
+   "source": "estimate"
+  },
+  {
+   "event": "hari_ibu",
+   "start": "2032-12-22",
+   "end": "2032-12-22",
+   "source": "official"
+  },
+  {
+   "event": "natal",
+   "start": "2032-12-25",
+   "end": "2032-12-25",
+   "source": "official"
+  },
+  {
+   "event": "akhir_tahun",
+   "start": "2032-12-31",
+   "end": "2033-01-01",
+   "source": "official"
+  },
+  {
+   "event": "tahun_baru",
+   "start": "2033-01-01",
+   "end": "2033-01-01",
+   "source": "official"
+  },
+  {
+   "event": "idulfitri",
+   "start": "2033-01-03",
+   "end": "2033-01-04",
+   "source": "estimate"
+  },
+  {
+   "event": "imlek",
+   "start": "2033-01-31",
+   "end": "2033-01-31",
+   "source": "estimate"
+  },
+  {
+   "event": "iduladha",
+   "start": "2033-03-12",
+   "end": "2033-03-12",
+   "source": "estimate"
+  },
+  {
+   "event": "nyepi",
+   "start": "2033-03-31",
+   "end": "2033-03-31",
+   "source": "estimate"
+  },
+  {
+   "event": "muharram",
+   "start": "2033-04-01",
+   "end": "2033-04-01",
+   "source": "estimate"
+  },
+  {
+   "event": "wafat_yesus",
+   "start": "2033-04-15",
+   "end": "2033-04-15",
+   "source": "estimate"
+  },
+  {
+   "event": "paskah",
+   "start": "2033-04-17",
+   "end": "2033-04-17",
+   "source": "estimate"
+  },
+  {
+   "event": "kartini",
+   "start": "2033-04-21",
+   "end": "2033-04-21",
+   "source": "official"
+  },
+  {
+   "event": "hari_buruh",
+   "start": "2033-05-01",
+   "end": "2033-05-01",
+   "source": "official"
+  },
+  {
+   "event": "hardiknas",
+   "start": "2033-05-02",
+   "end": "2033-05-02",
+   "source": "official"
+  },
+  {
+   "event": "waisak",
+   "start": "2033-05-13",
+   "end": "2033-05-13",
+   "source": "estimate"
+  },
+  {
+   "event": "harkitnas",
+   "start": "2033-05-20",
+   "end": "2033-05-20",
+   "source": "official"
+  },
+  {
+   "event": "kenaikan",
+   "start": "2033-05-26",
+   "end": "2033-05-26",
+   "source": "estimate"
+  },
+  {
+   "event": "pancasila",
+   "start": "2033-06-01",
+   "end": "2033-06-01",
+   "source": "official"
+  },
+  {
+   "event": "maulid",
+   "start": "2033-06-10",
+   "end": "2033-06-10",
+   "source": "estimate"
+  },
+  {
+   "event": "agustusan",
+   "start": "2033-08-17",
+   "end": "2033-08-17",
+   "source": "official"
+  },
+  {
+   "event": "batik",
+   "start": "2033-10-02",
+   "end": "2033-10-02",
+   "source": "official"
+  },
+  {
+   "event": "isra_miraj",
+   "start": "2033-10-21",
+   "end": "2033-10-21",
+   "source": "estimate"
+  },
+  {
+   "event": "sumpah_pemuda",
+   "start": "2033-10-28",
+   "end": "2033-10-28",
+   "source": "official"
+  },
+  {
+   "event": "pahlawan",
+   "start": "2033-11-10",
+   "end": "2033-11-10",
+   "source": "official"
+  },
+  {
+   "event": "ramadan",
+   "start": "2033-11-23",
+   "end": "2033-12-22",
+   "source": "estimate"
+  },
+  {
+   "event": "hari_guru",
+   "start": "2033-11-25",
+   "end": "2033-11-25",
+   "source": "official"
+  },
+  {
+   "event": "hari_ibu",
+   "start": "2033-12-22",
+   "end": "2033-12-22",
+   "source": "official"
+  },
+  {
+   "event": "idulfitri",
+   "start": "2033-12-23",
+   "end": "2033-12-24",
+   "source": "estimate"
+  },
+  {
+   "event": "natal",
+   "start": "2033-12-25",
+   "end": "2033-12-25",
+   "source": "official"
+  },
+  {
+   "event": "akhir_tahun",
+   "start": "2033-12-31",
+   "end": "2034-01-01",
+   "source": "official"
+  },
+  {
+   "event": "tahun_baru",
+   "start": "2034-01-01",
+   "end": "2034-01-01",
+   "source": "official"
+  },
+  {
+   "event": "imlek",
+   "start": "2034-02-19",
+   "end": "2034-02-19",
+   "source": "estimate"
+  },
+  {
+   "event": "iduladha",
+   "start": "2034-03-01",
+   "end": "2034-03-01",
+   "source": "estimate"
+  },
+  {
+   "event": "nyepi",
+   "start": "2034-03-20",
+   "end": "2034-03-20",
+   "source": "estimate"
+  },
+  {
+   "event": "muharram",
+   "start": "2034-03-22",
+   "end": "2034-03-22",
+   "source": "estimate"
+  },
+  {
+   "event": "wafat_yesus",
+   "start": "2034-04-07",
+   "end": "2034-04-07",
+   "source": "estimate"
+  },
+  {
+   "event": "paskah",
+   "start": "2034-04-09",
+   "end": "2034-04-09",
+   "source": "estimate"
+  },
+  {
+   "event": "kartini",
+   "start": "2034-04-21",
+   "end": "2034-04-21",
+   "source": "official"
+  },
+  {
+   "event": "hari_buruh",
+   "start": "2034-05-01",
+   "end": "2034-05-01",
+   "source": "official"
+  },
+  {
+   "event": "hardiknas",
+   "start": "2034-05-02",
+   "end": "2034-05-02",
+   "source": "official"
+  },
+  {
+   "event": "kenaikan",
+   "start": "2034-05-18",
+   "end": "2034-05-18",
+   "source": "estimate"
+  },
+  {
+   "event": "harkitnas",
+   "start": "2034-05-20",
+   "end": "2034-05-20",
+   "source": "official"
+  },
+  {
+   "event": "maulid",
+   "start": "2034-05-30",
+   "end": "2034-05-30",
+   "source": "estimate"
+  },
+  {
+   "event": "pancasila",
+   "start": "2034-06-01",
+   "end": "2034-06-01",
+   "source": "official"
+  },
+  {
+   "event": "waisak",
+   "start": "2034-06-01",
+   "end": "2034-06-01",
+   "source": "estimate"
+  },
+  {
+   "event": "agustusan",
+   "start": "2034-08-17",
+   "end": "2034-08-17",
+   "source": "official"
+  },
+  {
+   "event": "batik",
+   "start": "2034-10-02",
+   "end": "2034-10-02",
+   "source": "official"
+  },
+  {
+   "event": "isra_miraj",
+   "start": "2034-10-10",
+   "end": "2034-10-10",
+   "source": "estimate"
+  },
+  {
+   "event": "sumpah_pemuda",
+   "start": "2034-10-28",
+   "end": "2034-10-28",
+   "source": "official"
+  },
+  {
+   "event": "pahlawan",
+   "start": "2034-11-10",
+   "end": "2034-11-10",
+   "source": "official"
+  },
+  {
+   "event": "ramadan",
+   "start": "2034-11-12",
+   "end": "2034-12-11",
+   "source": "estimate"
+  },
+  {
+   "event": "hari_guru",
+   "start": "2034-11-25",
+   "end": "2034-11-25",
+   "source": "official"
+  },
+  {
+   "event": "idulfitri",
+   "start": "2034-12-12",
+   "end": "2034-12-13",
+   "source": "estimate"
+  },
+  {
+   "event": "hari_ibu",
+   "start": "2034-12-22",
+   "end": "2034-12-22",
+   "source": "official"
+  },
+  {
+   "event": "natal",
+   "start": "2034-12-25",
+   "end": "2034-12-25",
+   "source": "official"
+  },
+  {
+   "event": "akhir_tahun",
+   "start": "2034-12-31",
+   "end": "2035-01-01",
+   "source": "official"
+  },
+  {
+   "event": "tahun_baru",
+   "start": "2035-01-01",
+   "end": "2035-01-01",
+   "source": "official"
+  },
+  {
+   "event": "imlek",
+   "start": "2035-02-08",
+   "end": "2035-02-08",
+   "source": "estimate"
+  },
+  {
+   "event": "iduladha",
+   "start": "2035-02-19",
+   "end": "2035-02-19",
+   "source": "estimate"
+  },
+  {
+   "event": "nyepi",
+   "start": "2035-03-10",
+   "end": "2035-03-10",
+   "source": "estimate"
+  },
+  {
+   "event": "muharram",
+   "start": "2035-03-11",
+   "end": "2035-03-11",
+   "source": "estimate"
+  },
+  {
+   "event": "wafat_yesus",
+   "start": "2035-03-23",
+   "end": "2035-03-23",
+   "source": "estimate"
+  },
+  {
+   "event": "paskah",
+   "start": "2035-03-25",
+   "end": "2035-03-25",
+   "source": "estimate"
+  },
+  {
+   "event": "kartini",
+   "start": "2035-04-21",
+   "end": "2035-04-21",
+   "source": "official"
+  },
+  {
+   "event": "hari_buruh",
+   "start": "2035-05-01",
+   "end": "2035-05-01",
+   "source": "official"
+  },
+  {
+   "event": "hardiknas",
+   "start": "2035-05-02",
+   "end": "2035-05-02",
+   "source": "official"
+  },
+  {
+   "event": "kenaikan",
+   "start": "2035-05-03",
+   "end": "2035-05-03",
+   "source": "estimate"
+  },
+  {
+   "event": "harkitnas",
+   "start": "2035-05-20",
+   "end": "2035-05-20",
+   "source": "official"
+  },
+  {
+   "event": "maulid",
+   "start": "2035-05-20",
+   "end": "2035-05-20",
+   "source": "estimate"
+  },
+  {
+   "event": "waisak",
+   "start": "2035-05-22",
+   "end": "2035-05-22",
+   "source": "estimate"
+  },
+  {
+   "event": "pancasila",
+   "start": "2035-06-01",
+   "end": "2035-06-01",
+   "source": "official"
+  },
+  {
+   "event": "agustusan",
+   "start": "2035-08-17",
+   "end": "2035-08-17",
+   "source": "official"
+  },
+  {
+   "event": "isra_miraj",
+   "start": "2035-09-30",
+   "end": "2035-09-30",
+   "source": "estimate"
+  },
+  {
+   "event": "batik",
+   "start": "2035-10-02",
+   "end": "2035-10-02",
+   "source": "official"
+  },
+  {
+   "event": "sumpah_pemuda",
+   "start": "2035-10-28",
+   "end": "2035-10-28",
+   "source": "official"
+  },
+  {
+   "event": "ramadan",
+   "start": "2035-11-01",
+   "end": "2035-11-30",
+   "source": "estimate"
+  },
+  {
+   "event": "pahlawan",
+   "start": "2035-11-10",
+   "end": "2035-11-10",
+   "source": "official"
+  },
+  {
+   "event": "hari_guru",
+   "start": "2035-11-25",
+   "end": "2035-11-25",
+   "source": "official"
+  },
+  {
+   "event": "idulfitri",
+   "start": "2035-12-01",
+   "end": "2035-12-02",
+   "source": "estimate"
+  },
+  {
+   "event": "hari_ibu",
+   "start": "2035-12-22",
+   "end": "2035-12-22",
+   "source": "official"
+  },
+  {
+   "event": "natal",
+   "start": "2035-12-25",
+   "end": "2035-12-25",
+   "source": "official"
+  },
+  {
+   "event": "akhir_tahun",
+   "start": "2035-12-31",
+   "end": "2036-01-01",
+   "source": "official"
+  }
+ ]
+}
